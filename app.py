@@ -14,7 +14,9 @@ def home():
         question=question,
         result=result
     )
+@app.route("/about")
+def about():
+    return "<h1>About</h1><p>This is a simple FAQ Helper for College Students</p><p>Built by Yogamary</p>"
 if __name__ == "__main__":
     app.run(debug=True)
-
-    
+  
